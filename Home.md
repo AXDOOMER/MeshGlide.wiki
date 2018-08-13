@@ -1,9 +1,17 @@
-Welcome to the FPS_simple wiki!
+Welcome to the **MeshGlide** wiki!
 
-This project is using OpenGL < 2.0. 
+This project is using OpenGL < 2.0. I need to add shaders to improve the speed.
 
 In the future, it should be ported to modern OpenGL. See documentation:
 
 * Download the E-Book [here](https://open.gl/).
 * See OpenGL example [here](https://github.com/jckarter/hello-gl-ch3).
 * [This](https://learnopengl.com/Advanced-OpenGL/Depth-testing) looks good too.
+
+### Benchmark
+
+`valgrind` is a very good tool to do this. It can generate graphics that are very useful to see how the code behaves. 
+
+See: https://baptiste-wicht.com/posts/2011/09/profile-c-application-with-callgrind-kcachegrind.html
+
+![screenshot at 2018-08-13 02-23-21](https://user-images.githubusercontent.com/6194072/44015917-cb513084-9ea0-11e8-9077-d1915fa66ac6.png)
