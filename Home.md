@@ -8,6 +8,10 @@ In the future, it should be ported to modern OpenGL. See documentation:
 * See OpenGL example [here](https://github.com/jckarter/hello-gl-ch3).
 * [This](https://learnopengl.com/Advanced-OpenGL/Depth-testing) looks good too.
 
+### Packages to install under Open Suse 15 Leap
+
+`libglfw3 libglfw-devel libglut3 freeglut-devel libSDL2-2_0-0 libSDL2-devel libSDL2_image-2_0-0 libSDL2_image-devel czmq libzmq5 cppzmq-devel`
+
 ### Benchmark
 
 `valgrind` is a very good tool to do this. It can generate graphics that are very useful to see how the code behaves. 
