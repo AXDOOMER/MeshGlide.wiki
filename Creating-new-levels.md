@@ -1,8 +1,8 @@
-MeshGlide supports levels in OBJ format. Loading a level is done by using the `-level` command line parameter and specifying the path to the OBJ file. Its resources (textures) must be in the same folder.
+MeshGlide supports levels in OBJ format (`.obj` files). Loading a level is done by using the `-level` command line parameter and specifying the path to the OBJ file. Its resources (textures) must be in the same folder so MeshGlide can find them.
 
-Maps can be created with [GZDoom Builder](https://devbuilds.drdteam.org/gzdbbf/). You can build a DOOM map with this level editor and export it to OBJ from the "File" menu (check the boxes for texture export and 20% taller levels). The `.mtl` file is useless. In the `.obj` file, add the file extensions to the material names (`.PNG`) and at the top of the file, specify `scale 0.0313` which is the scale for DOOM maps. Player spawn spots must be added. See *MAP01_MAP012.obj* for an example.
+Maps can be created easily using [GZDoom Builder](https://devbuilds.drdteam.org/gzdbbf/). You can build a DOOM map with this level editor and export it to OBJ from the "File" menu (check the boxes for texture export and 20% taller levels). The MTL (`.mtl`) file is useless, MeshGlide will not use it. In the OBJ file, add the file extensions to the material names (should be `.PNG`) and at the top of the file, specify `scale 0.0313` which is the scale for DOOM maps. Player spawn spots must be added. See *MAP01_MAP012.obj* for an example.
 
-#### List of what must be done so an OBJ from GZDoom Builder is made compatible
+#### Summary of what must be done so an OBJ from GZDoom Builder is made compatible
 
 * Export the OBJ with textures and 20% taller walls
 * Delete the MTL file (unnecessary)
@@ -12,4 +12,4 @@ Maps can be created with [GZDoom Builder](https://devbuilds.drdteam.org/gzdbbf/)
 * Save the file with Linux/Unix line endings (because the original uses Windows `\r\n` newlines)
 * Make sure the resources (textures) are in the same folder as the OBJ file
 
-DOOM already has many WAD files that can be found online and converted in order to quickly get levels.
+DOOM already has many WAD files that can be found online and converted in order to quickly get new levels to play.
