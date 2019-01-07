@@ -1,0 +1,5 @@
+MeshGlide supports levels in OBJ format. Loading a level is done by using the `-level` command line parameter and specifying the path to the OBJ file. Its resources (textures) must be in the same folder.
+
+Maps can be created with [GZDoom Builder](https://devbuilds.drdteam.org/gzdbbf/). You can build a DOOM map with this level editor and export it to OBJ from the "File" menu (check the boxes for texture export and 20% taller levels). The `.mtl` file is useless. In the `.obj` file, add the file extensions to the material names (`.PNG`) and at the top of the file, specify `scale 0.0313` which is the scale for DOOM maps. Player spawn spots must be added. See *MAP01_MAP012.obj* for an example.
+
+DOOM already has many WAD files that can be found online and converted in order to quickly get levels.
