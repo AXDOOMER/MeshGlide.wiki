@@ -13,4 +13,7 @@ Maps can be created easily using [GZDoom Builder](https://devbuilds.drdteam.org/
 * Save the file with Linux/Unix line endings (because the original uses Windows `\r\n` newlines)
 * Make sure the resources (textures) are in the same folder as the OBJ file
 
-DOOM already has many WAD files that can be found online and converted in order to quickly get new levels to play. For example, TRINITY2.WAD was converted [(video)](https://twitter.com/AXDOOMER/status/1082061542928117760).
+DOOM already has many WAD files that can be found online and converted in order to quickly get new levels to play. For example, TRINITY2.WAD was converted [(video)](https://twitter.com/AXDOOMER/status/1082061542928117760). Screenshots below. 
+
+![screenshot_2019-01-07_12-37-11](https://user-images.githubusercontent.com/6194072/50783831-e4c57780-1279-11e9-9b38-99b8e4388d6a.png)
+![screenshot_2019-01-07_12-38-54](https://user-images.githubusercontent.com/6194072/50783833-e4c57780-1279-11e9-8ba2-2d341db6d0a3.png)
