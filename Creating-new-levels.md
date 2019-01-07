@@ -4,6 +4,7 @@ Maps can be created easily using [GZDoom Builder](https://devbuilds.drdteam.org/
 
 #### Summary of what must be done so an OBJ from GZDoom Builder is made compatible
 
+* Use the editor to fully open any door that's on the level
 * Export the OBJ with textures and 20% taller walls
 * Delete the MTL file (unnecessary)
 * Add `scale 0.0313` before anything else (except comments)
